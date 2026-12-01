@@ -14,7 +14,7 @@ namespace ExerciciosPadraoMVC.Models
         [Required(ErrorMessage = "a descrição é obrigatório")]
         public string Descricao { get; set; } = string.Empty;
 
-        [StringLength(100, MinimumLength = 3, ErrorMessage = "Nome deve ter entre 3 e 100 caracteres.")]
+        [StringLength(100, MinimumLength = 3, ErrorMessage = "Local deve ter entre 3 e 100 caracteres.")]
         [Required(ErrorMessage = "O local é obrigatório")]
         public string Local { get; set; } = string.Empty;
 

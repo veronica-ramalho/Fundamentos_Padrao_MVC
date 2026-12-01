@@ -27,9 +27,11 @@ namespace ExerciciosPadraoMVC.Controllers
 
         public IActionResult Detalhes(int id)
         {
-            var evento = _eventos.FirstOrDefault(a => a.Id == id);
+            var evento = _eventos.FirstOrDefault(e => e.Id == id);
             if (evento == null)
+            {
                 return NotFound();
+            }
 
             return View(evento);
         }

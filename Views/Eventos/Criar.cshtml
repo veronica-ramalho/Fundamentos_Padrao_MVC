@@ -28,7 +28,7 @@
     
     <p>
         <label asp-for="DataEvento"></label>
-        <input asp-for="DataEvento"/>
+        <input asp-for="DataEvento" type="datetime"/>
         <span asp-validation-for="DataEvento" class="erro"></span>
     </p>
     
@@ -40,7 +40,9 @@
     
     <p>
         <label asp-for="ValorIngresso"></label>
-        <input asp-for="ValorIngresso"/>
+        <input asp-for="ValorIngresso" type="number"/>
         <span asp-validation-for="ValorIngresso" class="erro"></span>
     </p>
+
+    <button type="submit">Salvar</button>
 </form>
